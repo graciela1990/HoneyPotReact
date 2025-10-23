@@ -1,0 +1,27 @@
+[
+{
+"id": "1",
+"name": "Dragon",
+"price": 6000 ,
+"category": "decoracion",
+"description": "dragon decorativo",
+"imageUrl": "/images/Dragon.jpeg"
+},
+{
+"id": "2",
+"name": "Fuente",
+"price":  18000,
+"category": "decoracion",
+"description": "fuente de humo",
+"imageUrl": "/images/Fuente.jpeg"
+},
+{
+"id": "3",
+"name": "Llaveros de egresados",
+"price":  2000,
+"category": "",
+"description": "llavero personalizado",
+"imageUrl": "/images/LlaverosEgresados.jpeg"
+}
+
+]
